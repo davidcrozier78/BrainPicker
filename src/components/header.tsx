@@ -19,6 +19,12 @@ export function Header() {
 
           <nav className="flex items-center gap-6">
             <Link
+              href="/dopewars"
+              className="text-sm font-medium text-amber-600 hover:text-amber-800 transition-colors"
+            >
+              Beer Wars
+            </Link>
+            <Link
               href="/book"
               className="text-sm font-medium text-gray-600 hover:text-gray-900 transition-colors"
             >
